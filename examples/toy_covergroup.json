@@ -1,0 +1,15 @@
+{
+  "description": "Toy example: a 1D covergroup over (burst, len) cannot guarantee a wrap-burst fault that needs both fields; adding one cross bin makes it revealing.",
+  "universe": [[0, 0], [0, 1], [0, 2], [0, 3], [1, 0], [1, 1], [1, 2], [1, 3], [2, 1], [2, 3]],
+  "bins": {
+    "burst_fixed": [[0, 0], [0, 1], [0, 2], [0, 3]],
+    "burst_incr": [[1, 0], [1, 1], [1, 2], [1, 3]],
+    "burst_wrap": [[2, 1], [2, 3]],
+    "len_short": [[0, 0], [0, 1], [1, 0], [1, 1], [2, 1]],
+    "len_long": [[0, 2], [0, 3], [1, 2], [1, 3], [2, 3]]
+  },
+  "kill_regions": {
+    "wrap_len3_offbyone": [[2, 3]],
+    "fixed_burst_stuck": [[0, 0], [0, 1], [0, 2], [0, 3]]
+  }
+}
